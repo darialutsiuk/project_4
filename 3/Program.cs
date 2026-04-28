@@ -20,5 +20,6 @@ class Program
 
         Console.WriteLine("\n   Парні від'ємні числа у зворотному порядку   ");
         Console.WriteLine(string.Join(", ", result));
+        //rrrrr
     }
 }
