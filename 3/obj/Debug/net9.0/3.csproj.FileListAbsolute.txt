@@ -1,0 +1,14 @@
+C:\Users\Admin\RiderProjects\practice1pr\3\bin\Debug\net9.0\3.exe
+C:\Users\Admin\RiderProjects\practice1pr\3\bin\Debug\net9.0\3.deps.json
+C:\Users\Admin\RiderProjects\practice1pr\3\bin\Debug\net9.0\3.runtimeconfig.json
+C:\Users\Admin\RiderProjects\practice1pr\3\bin\Debug\net9.0\3.dll
+C:\Users\Admin\RiderProjects\practice1pr\3\bin\Debug\net9.0\3.pdb
+C:\Users\Admin\RiderProjects\practice1pr\3\obj\Debug\net9.0\3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\RiderProjects\practice1pr\3\obj\Debug\net9.0\3.AssemblyInfoInputs.cache
+C:\Users\Admin\RiderProjects\practice1pr\3\obj\Debug\net9.0\3.AssemblyInfo.cs
+C:\Users\Admin\RiderProjects\practice1pr\3\obj\Debug\net9.0\3.csproj.CoreCompileInputs.cache
+C:\Users\Admin\RiderProjects\practice1pr\3\obj\Debug\net9.0\3.dll
+C:\Users\Admin\RiderProjects\practice1pr\3\obj\Debug\net9.0\refint\3.dll
+C:\Users\Admin\RiderProjects\practice1pr\3\obj\Debug\net9.0\3.pdb
+C:\Users\Admin\RiderProjects\practice1pr\3\obj\Debug\net9.0\3.genruntimeconfig.cache
+C:\Users\Admin\RiderProjects\practice1pr\3\obj\Debug\net9.0\ref\3.dll
