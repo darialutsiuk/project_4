@@ -60,7 +60,7 @@ class Program
         string json = JsonSerializer.Serialize(result,
             new JsonSerializerOptions { WriteIndented = true });
 
-        string jsonPath = @"C:\Users\Admin\RiderProjects\practice1pr\2\NewFile2.txt"; // 👈 змін на свій шлях
+        string jsonPath = @"C:\Users\Admin\RiderProjects\practice1pr\2\NewFile2.txt"; 
         File.WriteAllText(jsonPath, json);
 
         Console.WriteLine("\n  JSON  ");

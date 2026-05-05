@@ -12,3 +12,4 @@ C:\Users\Admin\RiderProjects\practice1pr\practice1pr\obj\Debug\net9.0\refint\pra
 C:\Users\Admin\RiderProjects\practice1pr\practice1pr\obj\Debug\net9.0\practice1pr.pdb
 C:\Users\Admin\RiderProjects\practice1pr\practice1pr\obj\Debug\net9.0\practice1pr.genruntimeconfig.cache
 C:\Users\Admin\RiderProjects\practice1pr\practice1pr\obj\Debug\net9.0\ref\practice1pr.dll
+C:\Users\Admin\RiderProjects\practice1pr\practice1pr\obj\Debug\net9.0\practice1pr.sourcelink.json

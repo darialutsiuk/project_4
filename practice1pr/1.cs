@@ -19,6 +19,7 @@ foreach (string line in File.ReadAllLines(file))
 Console.WriteLine("    До   ");
 foreach (string line in lines)
     Console.WriteLine(line);
+
 lines.Reverse();
 
 Console.WriteLine("\n   Після   ");
